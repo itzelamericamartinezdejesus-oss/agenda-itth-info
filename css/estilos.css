@@ -1,0 +1,11 @@
+/* Colores por estado de la cita */
+.estado-pendiente { background-color: #FFF4CC; }
+.estado-realizada { background-color: #DFF2E1; }
+.estado-cancelada { background-color: #E6E6E6; color: #777; text-decoration: line-through; }
+.alerta { color: #B00020; font-weight: bold; }
+
+/* Mensajes del formulario */
+form label { display: block; margin-top: 12px; }
+.error  { color: #B00020; font-size: 0.9em; display: block; }
+.exito  { background: #DFF2E1; border-left: 4px solid #2E7D32; padding: 8px 12px; }
+```[cite: 3]
